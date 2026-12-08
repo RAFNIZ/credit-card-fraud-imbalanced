@@ -246,12 +246,6 @@ If you use this repository in academic work, cite the associated
 research manuscript. Full bibliographic information and a DOI should be
 added here when the manuscript is formally published.
 
-## Author
-
-**RAFNIZ**
-
-GitHub: [@RAFNIZ](https://github.com/RAFNIZ)
-
 ------------------------------------------------------------------------
 
 *This repository is maintained for research reproducibility and academic
